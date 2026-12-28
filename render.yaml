@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: sipinjam-nzhffhrfi
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /
+    envVars:
+      - key: SIPINJAM_ADMIN_PASSWORD
+        generateValue: true

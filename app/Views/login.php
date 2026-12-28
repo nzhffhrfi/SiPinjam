@@ -33,7 +33,7 @@
                     <input class="form-control" id="password" name="password" type="password" autocomplete="current-password" placeholder="Masukkan kata sandi" required>
                     <button class="btn btn-primary w-100 login-button" type="submit">Masuk <span>→</span></button>
                 </form>
-                <div class="demo-box"><strong>Akun demo</strong><div><span>Admin</span><code>admin / sipinjam123</code></div><div><span>Mahasiswa</span><code>mahasiswa / mahasiswa123</code></div></div>
+                <div class="demo-box"><strong>Akun demo</strong><?php if (ENVIRONMENT !== 'production'): ?><div><span>Admin</span><code>admin / sipinjam123</code></div><?php endif ?><div><span>Mahasiswa</span><code>mahasiswa / mahasiswa123</code></div></div>
                 <p class="login-note">Dengan masuk, kamu menyetujui aturan penggunaan fasilitas kampus.</p>
             </div>
         </section>
