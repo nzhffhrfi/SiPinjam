@@ -22,6 +22,11 @@ class App extends BaseConfig
     {
         parent::__construct();
 
+        $baseURL = env('app.baseURL');
+        if (is_string($baseURL) && $baseURL !== '') {
+            $this->baseURL = rtrim($baseURL, '/') . '/';
+        }
+
         $renderUrl = getenv('RENDER_EXTERNAL_URL');
         if (is_string($renderUrl) && $renderUrl !== '') {
             $this->baseURL = rtrim($renderUrl, '/') . '/';
